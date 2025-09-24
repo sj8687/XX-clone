@@ -115,13 +115,42 @@ const handleLike = (postId: string) => {
     })
   );
 
-  // axios.post(
-  //   'http://localhost:8080/post/like-toggle',
-  //   { postId },
-  //   { withCredentials: true }
-  // ).catch(err => console.error('Error toggling like:', err));
+  axios.post(
+    'http://localhost:8080/Likes/like',
+    { postId },
+    { withCredentials: true }
+  ).catch(err => console.error('Error toggling like:', err));
+
+
 };
 
+
+
+// const fetchLike = async () => {
+//   try {
+//     const res = await axios.get('http://localhost:8080/Likes/like-get', {
+//       withCredentials: true,
+//     });
+
+//     console.log(res);
+    
+
+//     if (res.data && Array.isArray(res.data.posts)) {
+//       setPosts(res.data.posts);
+//     } else {
+//       console.error('Invalid response format:', res.data);
+//     }
+//   } catch (err) {
+//     console.error('Error fetching posts:', err);
+//   } finally {
+//     setLoading(false);
+//   }
+// };
+
+
+// useEffect(()=>{
+//   fetchLike()
+// },[])
 
 
   const handleToggleComments = (postId: string) => {

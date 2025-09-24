@@ -96,11 +96,11 @@ export default function CommentModal({
 
             {/* Emoji Picker */}
             <div>
-            {showEmojiPicker && (
-              <div className="z-50">
-                <EmojiPicker onEmojiClick={handleEmojiClick} />
-              </div>
-            )}
+              {showEmojiPicker && (
+                <div className="z-50">
+                  <EmojiPicker onEmojiClick={handleEmojiClick} />
+                </div>
+              )}
 
             </div>
           </div>

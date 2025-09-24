@@ -58,3 +58,10 @@ export interface CommentModalProps {
   postId: string;
   onCommentAdded?: () => void;
 }
+
+
+
+export interface LikeData {
+  postId: string;
+  likesCount: number;
+}
